@@ -11,6 +11,12 @@ At Egbe, we build tools for people who run businesses with AI agents. Egbe Labs 
 
 ## Studies
 
+### [Reviewing AI plan revisions](studies/reviewing-ai-plan-revisions/)
+
+Draft 90 was five words shorter than draft 89, yet 2,393 occurrences of ten-word sequences disappeared. We checked which revisions a reviewer would miss by sorting on word count and which tasks would disappear under a one-action-per-line rule.
+
+[See both comparisons and reproduce them offline](studies/reviewing-ai-plan-revisions/README.md)
+
 ### One Plan, 100 Codex Runs
 
 We asked Codex to improve the same product plan 100 times. It shortened a test from seven turns to three and found ways to check whether a learner could handle an unfamiliar order in a café. By draft 100 the plan ran to **51,012 words**. The team still had to decide what to ship first.
