@@ -13,6 +13,8 @@ We used the [English archive of one plan revised with Codex](https://github.com/
 
 These are separate counts. The first uses 98 edits over time. The second uses one annotated snapshot. We did not test whether these review practices improve a product.
 
+For a worked example of both checks, read [How to review an AI product plan before you hand it to a developer](https://egbe.ai/blog/how-to-review-ai-plan-changes/).
+
 ## Choosing 20 revisions
 
 We compared the baseline and 100 successive snapshots. Attempts 77 and 95 repeated the preceding text, so we left those attempts out of both rankings. Each edit uses the immediately preceding snapshot, including the repeated ones for 78 and 96.
