@@ -32,6 +32,10 @@ The plan grew by 42,315 words after draft 20. The Implementation section account
 
 ## Tools
 
+### Free trial payback calculator
+
+Did first payments cover the cost of the ads that brought in those trials? [Try the calculator](https://egbe.ai/tools/free-trial-payback-calculator/) or [run eight examples offline](tools/free-trial-payback-calculator/).
+
 ### Google Ads budget calculator
 
 How much of a fixed test budget can go to ads after setup costs and fees? [Try the calculator](https://egbe.ai/tools/google-ads-budget-calculator/) or [check the formula and run the examples offline](tools/google-ads-budget-calculator/).
