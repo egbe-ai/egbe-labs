@@ -1,0 +1,19 @@
+{
+  "version": "2",
+  "synthetic": true,
+  "columns": ["case", "riskUSD", "netUSD", "target", "state", "coverageCents", "capCents", "binding", "errorField"],
+  "rows": [
+    ["three sales", "150", "30", "3", "ready", 9000, 9000, "sales", null],
+    ["five sales", "150", "30", "5", "ready", 15000, 15000, "both", null],
+    ["six sales", "150", "30", "6", "ready", 18000, 15000, "risk", null],
+    ["one cent below", "89.99", "30", "3", "ready", 9000, 8999, "risk", null],
+    ["one cent above", "90.01", "30", "3", "ready", 9000, 9000, "sales", null],
+    ["before fees", "45", "10", "3", "ready", 3000, 3000, "sales", null],
+    ["no risk tolerance", "0", "10", "3", "ready", 3000, 0, "risk", null],
+    ["zero contribution", "45", "0", "3", "ready", 0, 0, "sales", null],
+    ["cost exceeds receipts", "45", "-0.01", "3", "ready", 0, 0, "sales", null],
+    ["unknown contribution", "45", "", "3", "missing", null, null, null, null],
+    ["fractional target", "45", "10", "2.5", "invalid", null, null, null, "target"],
+    ["negative loss limit", "-1", "10", "3", "invalid", null, null, null, "risk"]
+  ]
+}

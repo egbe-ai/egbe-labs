@@ -38,7 +38,7 @@ Did first payments cover the cost of the ads that brought in those trials? [Try 
 
 ### Google Ads budget calculator
 
-How much of a fixed test budget can go to ads after setup costs and fees? [Try the calculator](https://egbe.ai/tools/google-ads-budget-calculator/) or [check the formula and run the examples offline](tools/google-ads-budget-calculator/).
+What limits your test budget, the loss you can afford or the amount your first sales could cover? [Try the calculator](https://egbe.ai/tools/google-ads-budget-calculator/) or [run 12 quick and 17 detailed examples offline](tools/google-ads-budget-calculator/README.md).
 
 ## More from Egbe
 
