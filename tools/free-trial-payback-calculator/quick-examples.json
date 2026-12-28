@@ -1,0 +1,207 @@
+[
+  {
+    "name": "one more payment at the same net",
+    "input": {
+      "spend": "200",
+      "paid": "4",
+      "net": "40"
+    },
+    "expected": {
+      "state": "ready",
+      "cost": 20000,
+      "paid": 4,
+      "rate": 4000,
+      "kept": 16000,
+      "gap": 4000,
+      "more": 1,
+      "tenths": 800
+    }
+  },
+  {
+    "name": "an extra cent requires two payments",
+    "input": {
+      "spend": "200.01",
+      "paid": "4",
+      "net": "40"
+    },
+    "expected": {
+      "state": "ready",
+      "cost": 20001,
+      "paid": 4,
+      "rate": 4000,
+      "kept": 16000,
+      "gap": 4001,
+      "more": 2,
+      "tenths": 799
+    }
+  },
+  {
+    "name": "exactly covered",
+    "input": {
+      "spend": "60",
+      "paid": "4",
+      "net": "15"
+    },
+    "expected": {
+      "state": "ready",
+      "cost": 6000,
+      "paid": 4,
+      "rate": 1500,
+      "kept": 6000,
+      "gap": 0,
+      "more": null,
+      "tenths": 1000
+    }
+  },
+  {
+    "name": "one cent short",
+    "input": {
+      "spend": "60.01",
+      "paid": "4",
+      "net": "15"
+    },
+    "expected": {
+      "state": "ready",
+      "cost": 6001,
+      "paid": 4,
+      "rate": 1500,
+      "kept": 6000,
+      "gap": 1,
+      "more": 1,
+      "tenths": 999
+    }
+  },
+  {
+    "name": "one cent above cost",
+    "input": {
+      "spend": "59.99",
+      "paid": "4",
+      "net": "15"
+    },
+    "expected": {
+      "state": "ready",
+      "cost": 5999,
+      "paid": 4,
+      "rate": 1500,
+      "kept": 6000,
+      "gap": -1,
+      "more": null,
+      "tenths": 1000
+    }
+  },
+  {
+    "name": "no spend",
+    "input": {
+      "spend": "0",
+      "paid": "2",
+      "net": "6.25"
+    },
+    "expected": {
+      "state": "ready",
+      "cost": 0,
+      "paid": 2,
+      "rate": 625,
+      "kept": 1250,
+      "gap": -1250,
+      "more": null,
+      "tenths": null
+    }
+  },
+  {
+    "name": "no payments and unknown net",
+    "input": {
+      "spend": "18",
+      "paid": "0",
+      "net": ""
+    },
+    "expected": {
+      "state": "ready",
+      "cost": 1800,
+      "paid": 0,
+      "rate": null,
+      "kept": 0,
+      "gap": 1800,
+      "more": null,
+      "tenths": 0
+    }
+  },
+  {
+    "name": "zero kept",
+    "input": {
+      "spend": "18",
+      "paid": "2",
+      "net": "0"
+    },
+    "expected": {
+      "state": "ready",
+      "cost": 1800,
+      "paid": 2,
+      "rate": 0,
+      "kept": 0,
+      "gap": 1800,
+      "more": null,
+      "tenths": 0
+    }
+  },
+  {
+    "name": "fees after refunds",
+    "input": {
+      "spend": "18",
+      "paid": "2",
+      "net": "-0.25"
+    },
+    "expected": {
+      "state": "ready",
+      "cost": 1800,
+      "paid": 2,
+      "rate": -25,
+      "kept": -50,
+      "gap": 1850,
+      "more": null,
+      "tenths": null
+    }
+  },
+  {
+    "name": "less than one tenth of a percent",
+    "input": {
+      "spend": "100",
+      "paid": "1",
+      "net": "0.01"
+    },
+    "expected": {
+      "state": "ready",
+      "cost": 10000,
+      "paid": 1,
+      "rate": 1,
+      "kept": 1,
+      "gap": 9999,
+      "more": 9999,
+      "tenths": 0
+    }
+  },
+  {
+    "name": "unknown net with paid trials",
+    "input": {
+      "spend": "18",
+      "paid": "2",
+      "net": ""
+    },
+    "expected": {
+      "state": "missing"
+    }
+  },
+  {
+    "name": "fractional payment count",
+    "input": {
+      "spend": "18",
+      "paid": "1.5",
+      "net": "9"
+    },
+    "expected": {
+      "state": "invalid",
+      "errors": {
+        "paid": "Enter a whole count from 0 to 999,999,999 without commas."
+      }
+    }
+  }
+]
